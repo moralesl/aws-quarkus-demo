@@ -1,13 +1,14 @@
-import * as cdk from "@aws-cdk/core";
-import { CfnOutput } from "@aws-cdk/core";
-import * as ec2 from "@aws-cdk/aws-ec2";
-import * as eks from "@aws-cdk/aws-eks";
-import * as dynamodb from "@aws-cdk/aws-dynamodb";
+import * as cdk from "aws-cdk-lib";
+import { CfnOutput } from "aws-cdk-lib";
+import { Construct } from "constructs";
+import { aws_ec2 as ec2 } from "aws-cdk-lib";
+import { aws_eks as eks } from "aws-cdk-lib";
+import { aws_dynamodb as dynamodb } from "aws-cdk-lib";
 
 import { ALBIngressController } from "./ALBIngressController";
 
 class EksCdkStack extends cdk.Stack {
-  constructor(scope: cdk.Construct, id: string, props?: cdk.StackProps) {
+  constructor(scope: Construct, id: string, props?: cdk.StackProps) {
     super(scope, id, props);
 
     // define the vpc
