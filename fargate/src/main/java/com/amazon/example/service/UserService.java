@@ -18,8 +18,8 @@ package com.amazon.example.service;
 import com.amazon.example.pojo.User;
 import software.amazon.awssdk.services.dynamodb.DynamoDbClient;
 
-import javax.enterprise.context.ApplicationScoped;
-import javax.inject.Inject;
+import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.inject.Inject;
 import java.util.List;
 import java.util.stream.Collectors;
 
